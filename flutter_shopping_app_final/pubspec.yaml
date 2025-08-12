@@ -1,0 +1,31 @@
+name: flutter_shopping_app
+description: A sample Flutter shopping app built for Sprint Up final project.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/local_image.png
+    - assets/images/placeholder.png
+    - assets/l10n/intl_en.arb
+    - assets/l10n/intl_ar.arb
+
+  fonts:
+    - family: Suwannaphum
+      fonts:
+        - asset: assets/fonts/Suwannaphum-Regular.ttf

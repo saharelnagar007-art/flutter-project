@@ -1,0 +1,16 @@
+{
+  "@@locale": "ar",
+  "appTitle": "المتجر الجمالي",
+  "welcomeSignUp": "إنشاء حساب",
+  "welcomeSignIn": "تسجيل الدخول",
+  "ourProducts": "منتجاتنا",
+  "hotOffers": "العروض الساخنة",
+  "accountCreated": "تم إنشاء الحساب بنجاح",
+  "accountSignedIn": "تم تسجيل الدخول بنجاح",
+  "addToCart": "تمت إضافة المنتج إلى السلة",
+  "fullName": "الاسم الكامل",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "close": "إغلاق"
+}

@@ -1,0 +1,16 @@
+{
+  "@@locale": "en",
+  "appTitle": "Aesthetic Shop",
+  "welcomeSignUp": "Sign Up",
+  "welcomeSignIn": "Sign In",
+  "ourProducts": "Our Products",
+  "hotOffers": "Hot Offers",
+  "accountCreated": "Account created successfully",
+  "accountSignedIn": "Account sign-in successfully",
+  "addToCart": "Item added to the cart",
+  "fullName": "Full Name",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "close": "Close"
+}
